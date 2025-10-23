@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* App global resets/helpers */
+html, body, #__next { height: 100%; }
+
+:root {
+  --brand-rose-700: #a83f64;
+  --brand-rose-600: #b84a6e;
+  --brand-rose-500: #c4547a;
+}
+
+body { @apply antialiased bg-white text-zinc-900; }
+
+/* Utility helpers */
+.container-section { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+
+/* Simple pill style */
+.pill { @apply inline-flex items-center rounded-full border border-white/30 bg-white/10 px-3 py-1 text-sm text-white backdrop-blur-sm; }
+
+/* iPhone-like frame */
+.device-frame { @apply relative rounded-[34px] border border-black/20 bg-white shadow-2xl; }
+.device-notch { @apply absolute left-1/2 top-0 h-6 w-40 -translate-x-1/2 rounded-b-3xl bg-black/80; }
+
+/* gradient helpers matching hero */
+.hero-gradient { background: radial-gradient(1200px 600px at 20% 10%, rgba(255,255,255,0.15), transparent 60%), linear-gradient(180deg, var(--brand-rose-600), var(--brand-rose-700)); }
